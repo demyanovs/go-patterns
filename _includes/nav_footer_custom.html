@@ -1,5 +1,72 @@
-<div class="nav-footer-bmc" style="padding: 1rem 0.5rem; text-align: center;">
-  <a href="https://www.buymeacoffee.com/viacheslav.demianov" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important; width: 217px !important;">
-  </a>
-</div>
+<style>
+    .nav-footer-kosatka {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        box-sizing: border-box;
+        width: 100%;
+        padding: 0.5rem 1rem;
+        border-top: 1px solid #eeebee;
+        line-height: 1.3;
+        text-decoration: none;
+    }
+
+    .nav-footer-kosatka img {
+        flex-shrink: 0;
+        width: 20px;
+        height: 20px;
+    }
+
+    .nav-footer-kosatka strong {
+        margin-right: 0.25rem;
+        color: #27262b;
+        font-size: 0.9rem;
+    }
+
+    .nav-footer-kosatka small {
+        color: #5c5962;
+        font-size: 0.85rem;
+    }
+
+    /* Card at the bottom of the sidebar, from the theme's "md" breakpoint */
+    @media (min-width: 50rem) {
+        .nav-footer-kosatka {
+            gap: 0.625rem;
+            width: 232px;
+            max-width: calc(100% - 2rem);
+            margin: 1rem;
+            padding: 0.625rem;
+            border: 1px solid #eeebee;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+
+        .nav-footer-kosatka:hover,
+        .nav-footer-kosatka:focus-visible {
+            border-color: #22d3ee;
+        }
+
+        .nav-footer-kosatka img {
+            width: 32px;
+            height: 32px;
+        }
+
+        .nav-footer-kosatka strong,
+        .nav-footer-kosatka small {
+            display: block;
+            margin-right: 0;
+        }
+
+        .nav-footer-kosatka small {
+            font-size: 0.75rem;
+        }
+    }
+</style>
+
+<a class="nav-footer-kosatka" href="https://github.com/kosatka-cms/kosatka" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/kosatka.svg' | relative_url }}" alt="" width="32" height="32">
+    <span>
+        <strong>Kosatka</strong>
+        <small>Our open-source Go CMS</small>
+    </span>
+</a>
