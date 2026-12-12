@@ -286,264 +286,264 @@
     
     "relUrl": "/generative/generator#example"
   },"41": {
-    "doc": "Caching Patterns",
-    "title": "Caching Patterns",
-    "content": "Caching Patterns store expensive or frequently requested data in memory to improve performance and reduce repeated computations or data fetching. ",
-    "url": "/stability/caching",
-    
-    "relUrl": "/stability/caching"
-  },"42": {
-    "doc": "Caching Patterns",
-    "title": "1. With Map and sync.RWMutex",
-    "content": "Thread-safe cache with manual locking. ",
-    "url": "/stability/caching#1-with-map-and-syncrwmutex",
-    
-    "relUrl": "/stability/caching#1-with-map-and-syncrwmutex"
-  },"43": {
-    "doc": "Caching Patterns",
-    "title": "2. With sync.Map",
-    "content": "Concurrent cache with built-in locking. ",
-    "url": "/stability/caching#2-with-syncmap",
-    
-    "relUrl": "/stability/caching#2-with-syncmap"
-  },"44": {
-    "doc": "Caching Patterns",
-    "title": "3. With Automatic Cleanup",
-    "content": "Cache with background removal of stale data. ",
-    "url": "/stability/caching#3-with-automatic-cleanup",
-    
-    "relUrl": "/stability/caching#3-with-automatic-cleanup"
-  },"45": {
-    "doc": "Stability Patterns",
-    "title": "Stability Patterns",
-    "content": "Patterns focus on making systems more resilient, ensuring they handle failure gracefully. ",
-    "url": "/stability",
-    
-    "relUrl": "/stability"
-  },"46": {
-    "doc": "Stability Patterns",
-    "title": "1. Retry",
-    "content": "Retries failed operations with optional backoff strategies. ",
-    "url": "/stability#1-retry",
-    
-    "relUrl": "/stability#1-retry"
-  },"47": {
-    "doc": "Stability Patterns",
-    "title": "2. Timeout",
-    "content": "Prevents operations from running indefinitely by enforcing time limits. ",
-    "url": "/stability#2-timeout",
-    
-    "relUrl": "/stability#2-timeout"
-  },"48": {
-    "doc": "Stability Patterns",
-    "title": "3. Drop",
-    "content": "Drops incoming data when the system is overloaded, preventing it from being overwhelmed. ",
-    "url": "/stability#3-drop",
-    
-    "relUrl": "/stability#3-drop"
-  },"49": {
-    "doc": "Stability Patterns",
-    "title": "4. Circuit Breaker",
-    "content": "Prevents further attempts to execute an operation after a certain number of failures, allowing the system to recover. ",
-    "url": "/stability#4-circuit-breaker",
-    
-    "relUrl": "/stability#4-circuit-breaker"
-  },"50": {
-    "doc": "Stability Patterns",
-    "title": "5. Caching",
-    "content": "Reduces repeated expensive computations or I/O. | With Map and sync.RWMutex | With sync.Map | With Automatic Cleanup | . ",
-    "url": "/stability#5-caching",
-    
-    "relUrl": "/stability#5-caching"
-  },"51": {
-    "doc": "Creational Patterns",
-    "title": "Creational Patterns",
-    "content": "Patterns focus on flexible and controlled object creation, often using interfaces, functions, and struct composition rather than traditional class-based inheritance. ",
-    "url": "/creational",
-    
-    "relUrl": "/creational"
-  },"52": {
-    "doc": "Creational Patterns",
-    "title": "1. Functional Options",
-    "content": "Uses variadic option functions to configure an object. ",
-    "url": "/creational#1-functional-options",
-    
-    "relUrl": "/creational#1-functional-options"
-  },"53": {
-    "doc": "Creational Patterns",
-    "title": "2. Configuration Struct + Factory",
-    "content": "Mimics traditional builders with method chaining. ",
-    "url": "/creational#2-configuration-struct--factory",
-    
-    "relUrl": "/creational#2-configuration-struct--factory"
-  },"54": {
-    "doc": "Creational Patterns",
-    "title": "3. Configurable Object",
-    "content": "Allows an object to be created with default values and then configured step-by-step through setter methods. ",
-    "url": "/creational#3-configurable-object",
-    
-    "relUrl": "/creational#3-configurable-object"
-  },"55": {
-    "doc": "Creational Patterns",
-    "title": "4. Lazy Initialization",
-    "content": "Delays object creation until it’s needed. ",
-    "url": "/creational#4-lazy-initialization",
-    
-    "relUrl": "/creational#4-lazy-initialization"
-  },"56": {
-    "doc": "Creational Patterns",
-    "title": "5. Fluent Interfaces",
-    "content": "Chaining method calls on the same object, often seen in SQL builders or HTTP clients. ",
-    "url": "/creational#5-fluent-interfaces",
-    
-    "relUrl": "/creational#5-fluent-interfaces"
-  },"57": {
-    "doc": "Synchronization",
-    "title": "Synchronization Patterns",
-    "content": "Patterns involving coordinating shared state between goroutines. ",
-    "url": "/sync#synchronization-patterns",
-    
-    "relUrl": "/sync#synchronization-patterns"
-  },"58": {
-    "doc": "Synchronization",
-    "title": "1. Mutex",
-    "content": "Ensures exclusive access to a resource by one goroutine at a time. ",
-    "url": "/sync#1-mutex",
-    
-    "relUrl": "/sync#1-mutex"
-  },"59": {
-    "doc": "Synchronization",
-    "title": "2. Semaphore",
-    "content": "Controls the number of goroutines allowed to access a resource at once. ",
-    "url": "/sync#2-semaphore",
-    
-    "relUrl": "/sync#2-semaphore"
-  },"60": {
-    "doc": "Synchronization",
-    "title": "3. Singleflight",
-    "content": "Deduplicates concurrent identical calls so only one executes and all callers share the result. ",
-    "url": "/sync#3-singleflight",
-    
-    "relUrl": "/sync#3-singleflight"
-  },"61": {
-    "doc": "Synchronization",
-    "title": "Synchronization",
-    "content": " ",
-    "url": "/sync",
-    
-    "relUrl": "/sync"
-  },"62": {
-    "doc": "Parallel Computing",
-    "title": "Parallel Computing Patterns",
-    "content": "Patterns that involve running multiple independent tasks concurrently to improve performance. ",
-    "url": "/parallel-computing#parallel-computing-patterns",
-    
-    "relUrl": "/parallel-computing#parallel-computing-patterns"
-  },"63": {
-    "doc": "Parallel Computing",
-    "title": "1. Worker Pool",
-    "content": "Limits concurrency by reusing a fixed number of goroutines to process tasks. ",
-    "url": "/parallel-computing#1-worker-pool",
-    
-    "relUrl": "/parallel-computing#1-worker-pool"
-  },"64": {
-    "doc": "Parallel Computing",
-    "title": "2. Queuing",
-    "content": "Buffers tasks for controlled, sequential or concurrent processing. ",
-    "url": "/parallel-computing#2-queuing",
-    
-    "relUrl": "/parallel-computing#2-queuing"
-  },"65": {
-    "doc": "Parallel Computing",
-    "title": "3. Parallel For Loop",
-    "content": "Runs loop iterations concurrently using goroutines. ",
-    "url": "/parallel-computing#3-parallel-for-loop",
-    
-    "relUrl": "/parallel-computing#3-parallel-for-loop"
-  },"66": {
-    "doc": "Parallel Computing",
-    "title": "4. Map-Reduce",
-    "content": "Distributes tasks across multiple workers and aggregates results. ",
-    "url": "/parallel-computing#4-map-reduce",
-    
-    "relUrl": "/parallel-computing#4-map-reduce"
-  },"67": {
-    "doc": "Parallel Computing",
-    "title": "5. Future (Promise)",
-    "content": "Represents a value that will be available at some point in the future, allowing asynchronous computation. ",
-    "url": "/parallel-computing#5-future-promise",
-    
-    "relUrl": "/parallel-computing#5-future-promise"
-  },"68": {
-    "doc": "Parallel Computing",
-    "title": "6. Error Group",
-    "content": "Runs goroutines in parallel with error handling and cancellation. ",
-    "url": "/parallel-computing#6-error-group",
-    
-    "relUrl": "/parallel-computing#6-error-group"
-  },"69": {
-    "doc": "Parallel Computing",
-    "title": "Parallel Computing",
-    "content": " ",
-    "url": "/parallel-computing",
-    
-    "relUrl": "/parallel-computing"
-  },"70": {
-    "doc": "Generative Patterns",
-    "title": "Generative Patterns",
-    "content": "Patterns focused on spawning new goroutines, often involving channels or dynamic generation. ",
-    "url": "/generative",
-    
-    "relUrl": "/generative"
-  },"71": {
-    "doc": "Generative Patterns",
-    "title": "1. Generator",
-    "content": "Simple value producer using goroutines and channels. ",
-    "url": "/generative#1-generator",
-    
-    "relUrl": "/generative#1-generator"
-  },"72": {
-    "doc": "Generative Patterns",
-    "title": "2. Fan In",
-    "content": "Merging multiple inputs into one output. ",
-    "url": "/generative#2-fan-in",
-    
-    "relUrl": "/generative#2-fan-in"
-  },"73": {
-    "doc": "Generative Patterns",
-    "title": "3. Fan Out",
-    "content": "Splitting one input to multiple outputs. ",
-    "url": "/generative#3-fan-out",
-    
-    "relUrl": "/generative#3-fan-out"
-  },"74": {
-    "doc": "Generative Patterns",
-    "title": "4. Pipeline",
-    "content": "Series of stages connected by channels. ",
-    "url": "/generative#4-pipeline",
-    
-    "relUrl": "/generative#4-pipeline"
-  },"75": {
-    "doc": "Concurrency Patterns",
-    "title": "Concurrency Patterns",
-    "content": "Patterns address managing multiple tasks concurrently, leveraging its built-in goroutines and channels for efficient parallelism. Explore categories: . | Generative . | Generator | Fan In | Fan Out | Pipeline | . | Synchronization . | Mutex | Semaphore | Singleflight | . | Parallel Computing . | Worker Pool | Queuing | Parallel For Loop | Map-Reduce | Future (Promise) | Error Group | . | . ",
-    "url": "/concurrency",
-    
-    "relUrl": "/concurrency"
-  },"76": {
     "doc": "Database Patterns",
     "title": "Database Patterns",
     "content": "These patterns help you group database work into atomic, consistent steps. ",
     "url": "/database",
     
     "relUrl": "/database"
-  },"77": {
+  },"42": {
     "doc": "Database Patterns",
     "title": "1. Unit of Work (Transaction Manager)",
     "content": "Groups related reads and writes into a single transactional unit. ",
     "url": "/database#1-unit-of-work-transaction-manager",
     
     "relUrl": "/database#1-unit-of-work-transaction-manager"
+  },"43": {
+    "doc": "Caching Patterns",
+    "title": "Caching Patterns",
+    "content": "Caching Patterns store expensive or frequently requested data in memory to improve performance and reduce repeated computations or data fetching. ",
+    "url": "/stability/caching",
+    
+    "relUrl": "/stability/caching"
+  },"44": {
+    "doc": "Caching Patterns",
+    "title": "1. With Map and sync.RWMutex",
+    "content": "Thread-safe cache with manual locking. ",
+    "url": "/stability/caching#1-with-map-and-syncrwmutex",
+    
+    "relUrl": "/stability/caching#1-with-map-and-syncrwmutex"
+  },"45": {
+    "doc": "Caching Patterns",
+    "title": "2. With sync.Map",
+    "content": "Concurrent cache with built-in locking. ",
+    "url": "/stability/caching#2-with-syncmap",
+    
+    "relUrl": "/stability/caching#2-with-syncmap"
+  },"46": {
+    "doc": "Caching Patterns",
+    "title": "3. With Automatic Cleanup",
+    "content": "Cache with background removal of stale data. ",
+    "url": "/stability/caching#3-with-automatic-cleanup",
+    
+    "relUrl": "/stability/caching#3-with-automatic-cleanup"
+  },"47": {
+    "doc": "Stability Patterns",
+    "title": "Stability Patterns",
+    "content": "Patterns focus on making systems more resilient, ensuring they handle failure gracefully. ",
+    "url": "/stability",
+    
+    "relUrl": "/stability"
+  },"48": {
+    "doc": "Stability Patterns",
+    "title": "1. Retry",
+    "content": "Retries failed operations with optional backoff strategies. ",
+    "url": "/stability#1-retry",
+    
+    "relUrl": "/stability#1-retry"
+  },"49": {
+    "doc": "Stability Patterns",
+    "title": "2. Timeout",
+    "content": "Prevents operations from running indefinitely by enforcing time limits. ",
+    "url": "/stability#2-timeout",
+    
+    "relUrl": "/stability#2-timeout"
+  },"50": {
+    "doc": "Stability Patterns",
+    "title": "3. Drop",
+    "content": "Drops incoming data when the system is overloaded, preventing it from being overwhelmed. ",
+    "url": "/stability#3-drop",
+    
+    "relUrl": "/stability#3-drop"
+  },"51": {
+    "doc": "Stability Patterns",
+    "title": "4. Circuit Breaker",
+    "content": "Prevents further attempts to execute an operation after a certain number of failures, allowing the system to recover. ",
+    "url": "/stability#4-circuit-breaker",
+    
+    "relUrl": "/stability#4-circuit-breaker"
+  },"52": {
+    "doc": "Stability Patterns",
+    "title": "5. Caching",
+    "content": "Reduces repeated expensive computations or I/O. | With Map and sync.RWMutex | With sync.Map | With Automatic Cleanup | . ",
+    "url": "/stability#5-caching",
+    
+    "relUrl": "/stability#5-caching"
+  },"53": {
+    "doc": "Creational Patterns",
+    "title": "Creational Patterns",
+    "content": "Patterns focus on flexible and controlled object creation, often using interfaces, functions, and struct composition rather than traditional class-based inheritance. ",
+    "url": "/creational",
+    
+    "relUrl": "/creational"
+  },"54": {
+    "doc": "Creational Patterns",
+    "title": "1. Functional Options",
+    "content": "Uses variadic option functions to configure an object. ",
+    "url": "/creational#1-functional-options",
+    
+    "relUrl": "/creational#1-functional-options"
+  },"55": {
+    "doc": "Creational Patterns",
+    "title": "2. Configuration Struct + Factory",
+    "content": "Mimics traditional builders with method chaining. ",
+    "url": "/creational#2-configuration-struct--factory",
+    
+    "relUrl": "/creational#2-configuration-struct--factory"
+  },"56": {
+    "doc": "Creational Patterns",
+    "title": "3. Configurable Object",
+    "content": "Allows an object to be created with default values and then configured step-by-step through setter methods. ",
+    "url": "/creational#3-configurable-object",
+    
+    "relUrl": "/creational#3-configurable-object"
+  },"57": {
+    "doc": "Creational Patterns",
+    "title": "4. Lazy Initialization",
+    "content": "Delays object creation until it’s needed. ",
+    "url": "/creational#4-lazy-initialization",
+    
+    "relUrl": "/creational#4-lazy-initialization"
+  },"58": {
+    "doc": "Creational Patterns",
+    "title": "5. Fluent Interfaces",
+    "content": "Chaining method calls on the same object, often seen in SQL builders or HTTP clients. ",
+    "url": "/creational#5-fluent-interfaces",
+    
+    "relUrl": "/creational#5-fluent-interfaces"
+  },"59": {
+    "doc": "Generative Patterns",
+    "title": "Generative Patterns",
+    "content": "Patterns focused on spawning new goroutines, often involving channels or dynamic generation. ",
+    "url": "/generative",
+    
+    "relUrl": "/generative"
+  },"60": {
+    "doc": "Generative Patterns",
+    "title": "1. Generator",
+    "content": "Simple value producer using goroutines and channels. ",
+    "url": "/generative#1-generator",
+    
+    "relUrl": "/generative#1-generator"
+  },"61": {
+    "doc": "Generative Patterns",
+    "title": "2. Fan In",
+    "content": "Merging multiple inputs into one output. ",
+    "url": "/generative#2-fan-in",
+    
+    "relUrl": "/generative#2-fan-in"
+  },"62": {
+    "doc": "Generative Patterns",
+    "title": "3. Fan Out",
+    "content": "Splitting one input to multiple outputs. ",
+    "url": "/generative#3-fan-out",
+    
+    "relUrl": "/generative#3-fan-out"
+  },"63": {
+    "doc": "Generative Patterns",
+    "title": "4. Pipeline",
+    "content": "Series of stages connected by channels. ",
+    "url": "/generative#4-pipeline",
+    
+    "relUrl": "/generative#4-pipeline"
+  },"64": {
+    "doc": "Parallel Computing",
+    "title": "Parallel Computing Patterns",
+    "content": "Patterns that involve running multiple independent tasks concurrently to improve performance. ",
+    "url": "/parallel-computing#parallel-computing-patterns",
+    
+    "relUrl": "/parallel-computing#parallel-computing-patterns"
+  },"65": {
+    "doc": "Parallel Computing",
+    "title": "1. Worker Pool",
+    "content": "Limits concurrency by reusing a fixed number of goroutines to process tasks. ",
+    "url": "/parallel-computing#1-worker-pool",
+    
+    "relUrl": "/parallel-computing#1-worker-pool"
+  },"66": {
+    "doc": "Parallel Computing",
+    "title": "2. Queuing",
+    "content": "Buffers tasks for controlled, sequential or concurrent processing. ",
+    "url": "/parallel-computing#2-queuing",
+    
+    "relUrl": "/parallel-computing#2-queuing"
+  },"67": {
+    "doc": "Parallel Computing",
+    "title": "3. Parallel For Loop",
+    "content": "Runs loop iterations concurrently using goroutines. ",
+    "url": "/parallel-computing#3-parallel-for-loop",
+    
+    "relUrl": "/parallel-computing#3-parallel-for-loop"
+  },"68": {
+    "doc": "Parallel Computing",
+    "title": "4. Map-Reduce",
+    "content": "Distributes tasks across multiple workers and aggregates results. ",
+    "url": "/parallel-computing#4-map-reduce",
+    
+    "relUrl": "/parallel-computing#4-map-reduce"
+  },"69": {
+    "doc": "Parallel Computing",
+    "title": "5. Future (Promise)",
+    "content": "Represents a value that will be available at some point in the future, allowing asynchronous computation. ",
+    "url": "/parallel-computing#5-future-promise",
+    
+    "relUrl": "/parallel-computing#5-future-promise"
+  },"70": {
+    "doc": "Parallel Computing",
+    "title": "6. Error Group",
+    "content": "Runs goroutines in parallel with error handling and cancellation. ",
+    "url": "/parallel-computing#6-error-group",
+    
+    "relUrl": "/parallel-computing#6-error-group"
+  },"71": {
+    "doc": "Parallel Computing",
+    "title": "Parallel Computing",
+    "content": " ",
+    "url": "/parallel-computing",
+    
+    "relUrl": "/parallel-computing"
+  },"72": {
+    "doc": "Synchronization",
+    "title": "Synchronization Patterns",
+    "content": "Patterns involving coordinating shared state between goroutines. ",
+    "url": "/sync#synchronization-patterns",
+    
+    "relUrl": "/sync#synchronization-patterns"
+  },"73": {
+    "doc": "Synchronization",
+    "title": "1. Mutex",
+    "content": "Ensures exclusive access to a resource by one goroutine at a time. ",
+    "url": "/sync#1-mutex",
+    
+    "relUrl": "/sync#1-mutex"
+  },"74": {
+    "doc": "Synchronization",
+    "title": "2. Semaphore",
+    "content": "Controls the number of goroutines allowed to access a resource at once. ",
+    "url": "/sync#2-semaphore",
+    
+    "relUrl": "/sync#2-semaphore"
+  },"75": {
+    "doc": "Synchronization",
+    "title": "3. Singleflight",
+    "content": "Deduplicates concurrent identical calls so only one executes and all callers share the result. ",
+    "url": "/sync#3-singleflight",
+    
+    "relUrl": "/sync#3-singleflight"
+  },"76": {
+    "doc": "Synchronization",
+    "title": "Synchronization",
+    "content": " ",
+    "url": "/sync",
+    
+    "relUrl": "/sync"
+  },"77": {
+    "doc": "Concurrency Patterns",
+    "title": "Concurrency Patterns",
+    "content": "Patterns address managing multiple tasks concurrently, leveraging its built-in goroutines and channels for efficient parallelism. Explore categories: . | Generative . | Generator | Fan In | Fan Out | Pipeline | . | Synchronization . | Mutex | Semaphore | Singleflight | . | Parallel Computing . | Worker Pool | Queuing | Parallel For Loop | Map-Reduce | Future (Promise) | Error Group | . | . ",
+    "url": "/concurrency",
+    
+    "relUrl": "/concurrency"
   },"78": {
     "doc": "Home",
     "title": "Welcome to Go Patterns",
